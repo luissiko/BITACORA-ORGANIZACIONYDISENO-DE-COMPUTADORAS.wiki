@@ -9,7 +9,7 @@
 - Definicion de lo que es una computadora (Degines una computadora en tus propias palabras o lo que hayas entendido)
 
 
->>>>>>>>>>Hardware y software (Agregas ambos conceptos)
+* Hardware y software (Agregas ambos conceptos)
 Hardware:
 El hardware se refiere a todas las partes físicas y tangibles de una computadora o dispositivo electrónico. Estas partes incluyen componentes como la CPU (unidad central de procesamiento), memoria RAM, disco duro, placa base, monitor, teclado, mouse y cualquier otro dispositivo físico que forme parte del sistema. El hardware es esencial para el funcionamiento y la operación de la computadora.
 
