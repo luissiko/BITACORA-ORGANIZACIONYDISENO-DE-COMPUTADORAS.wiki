@@ -1,6 +1,6 @@
 # BITACORA DE DISEÑO DE DATOS ESTRUCTURADO:
 ## Tarea #999
-[](https://cdn.shopify.com/s/files/1/0049/0445/2182/products/CARITA_FELIZ_ANTI-STREESS_800x.PNG?v=1567005937
+![](https://img.freepik.com/vector-premium/dibujos-animados-cara-feliz-emoji-diseno-simple-estilo-minimalista-ilustracion_529206-159.jpg)
 
 
 Crear cuenta de https://github.com/
