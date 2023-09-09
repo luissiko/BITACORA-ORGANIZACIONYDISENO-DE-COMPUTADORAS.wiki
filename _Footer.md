@@ -1,6 +1,7 @@
 # BITACORA DE DISEÑO DE DATOS ESTRUCTURADO:
 ## Tarea #999
-![](https://images.emojiterra.com/google/android-pie/245px/1f60a.png)
+https://img.freepik.com/vector-premium/dibujos-animados-cara-feliz-emoji-diseno-simple-estilo-minimalista-ilustracion_529206-159.jpg
+
 
 Crear cuenta de https://github.com/
 crear un repositorio para llevar un portafolio de tareas
