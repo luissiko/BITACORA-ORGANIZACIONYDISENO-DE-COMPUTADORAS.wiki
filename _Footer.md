@@ -1,6 +1,6 @@
 # BITACORA DE DISEÑO DE DATOS ESTRUCTURADO:
 ## Tarea #999
-https://img.freepik.com/vector-premium/dibujos-animados-cara-feliz-emoji-diseno-simple-estilo-minimalista-ilustracion_529206-159.jpg
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcdn.wp-modula.com%2Fclient%2Fq_lossless%2Cret_img%2Fhttp%3A%2Ff10.homes%2Fcarita-feliz&psig=AOvVaw1FKJIA71bus7hOhYO3vB1m&ust=1694377338989000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCPjY-cytnoEDFQAAAAAdAAAAABAa)
 
 
 Crear cuenta de https://github.com/
