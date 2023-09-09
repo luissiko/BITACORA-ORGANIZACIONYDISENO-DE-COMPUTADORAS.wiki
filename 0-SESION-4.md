@@ -90,6 +90,8 @@ Librerías y Módulos: Python cuenta con librerías y módulos que proporcionan 
 El manejo de datos es una parte fundamental de la programación, ya que te permite trabajar con información real y llevar a cabo operaciones útiles con ella. Python ofrece una amplia gama de herramientas y enfoques para facilitar esta tarea.
 
 https://www.youtube.com/watch?v=asOnjdw5oXI
+![](https://i.ytimg.com/vi/yRuadbTZu_w/sddefault.jpg)
+
 ## Funciones
 una función es un bloque de código que realiza una tarea específica y puede ser reutilizado en diferentes partes de un programa. Las funciones permiten organizar y modularizar el código, lo que hace que sea más fácil de entender, mantener y depurar. En esencia, una función toma ciertos valores de entrada, realiza una serie de operaciones y devuelve un valor de salida.
 
@@ -112,5 +114,6 @@ x = 5 y = 3 resultado_suma = suma(x, y) print(resultado_suma) # Esto imprimirá 
 Las funciones son una parte fundamental de la programación en Python ya que promueven la reutilización del código, la organización y la modularidad.
 ## Lenguajes de programacion compilados e interpretados
 https://www.youtube.com/watch?v=_C7Uj7O5o_Q
+![](https://cosasdedevs.com/media/posts/photos/funciones-python.png)
 
 
