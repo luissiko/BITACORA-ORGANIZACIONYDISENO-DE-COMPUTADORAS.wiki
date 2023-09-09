@@ -1,6 +1,6 @@
 # BITACORA DE DISEÑO DE DATOS ESTRUCTURADO:
 ## Tarea #999
-![](https://images.emojiterra.com/google/android-pie/512px/1f60a.png)
+![](https://images.emojiterra.com/google/android-pie/245px/1f60a.png)
 
 Crear cuenta de https://github.com/
 crear un repositorio para llevar un portafolio de tareas
