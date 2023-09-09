@@ -1,1 +1,1 @@
-.
+# Tarea #992 Subir a su repositorio de tareas todos los ejercicios realizados en clase, y cableados usando el simulador de circuitos. para el 20/09/2023 a más tardar. Subir tabla de verdad, diagrama y circuito cableado en el simulador.
