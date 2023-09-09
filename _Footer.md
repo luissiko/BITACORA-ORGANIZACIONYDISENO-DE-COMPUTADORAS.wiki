@@ -1,5 +1,6 @@
 # BITACORA DE DISEÑO DE DATOS ESTRUCTURADO:
 ## Tarea #999
+![](https://images.emojiterra.com/google/android-pie/512px/1f60a.png)
 
 Crear cuenta de https://github.com/
 crear un repositorio para llevar un portafolio de tareas
@@ -7,17 +8,15 @@ agregar al maestro como colaborador
 Registrarse en el programa de github for education aqui https://education.github.com/discount_requests/application
 https://education.github.com/discount_requests/application
 
-### Tarea #998 - Descargar los libros
+## Tarea #998 - Descargar los libros
 https://drive.google.com/drive/folders/1UEcLgHmIAvucd9AZp8R18DAnram6s616?usp=sharing
 [Google Drive: Sign-in](https://drive.google.com/drive/folders/1UEcLgHmIAvucd9AZp8R18DAnram6s616?usp=sharing)
 Access Google Drive with a Google account (for personal use) or Google Workspace account (for business use).
 
-Tarea #997 -  Compartir una noticia sobre tecnologia/redes/seguridad, (Compartir el link en el canal de ⁠noticias ) esta tarea es diaria
-Tarea #995 - En la wiki de su repositorio de github, llevar una bitacora que documente cada clase. Ya sea en formato de apuntes o a manera de resumen de lo que se vio en clase. La bitacora debe estar hecha con Markdown. @OyDDC23
+## Tarea #997 -  Compartir una noticia sobre tecnologia/redes/seguridad, (Compartir el link en el canal de ⁠noticias ) esta tarea es diaria
+Tarea #995 - En la wiki de su repositorio de github, llevar una bitacora que documente cada clase. Ya sea en formato de apuntes o a manera de resumen de lo que se vio en clase. La bitacora debe estar hecha con Markdown. 
 
-Algo asi como:
-
-Sesion 1:
+## Sesion 1:
 
 Presentacion de la materia
 Rubrica
