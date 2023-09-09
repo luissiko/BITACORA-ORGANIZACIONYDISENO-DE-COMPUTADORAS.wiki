@@ -1,8 +1,8 @@
 ### 1.-Sistema numerico binario (Aqui pones una breve descripcion de lo que hayas entendido)
-# 2.-Sistema numerico decimal (Aqui pones una breve descripcion de lo que hayas entendido)
-# 3.-Conversion binario decimal (Aqui añades mas detalle sobre el proceso)
-# 4.-Conversion decimal a binario (Aqui añades mas detalle sobre el proceso)
-# 5.-¿Que es una palabra en el CPU?
+### 2.-Sistema numerico decimal (Aqui pones una breve descripcion de lo que hayas entendido)
+### 3.-Conversion binario decimal (Aqui añades mas detalle sobre el proceso)
+### 4.-Conversion decimal a binario (Aqui añades mas detalle sobre el proceso)
+### 5.-¿Que es una palabra en el CPU?
 
 
 # 1.-Sistema numerico binario (Aqui pones una breve descripcion de lo que hayas entendido)
