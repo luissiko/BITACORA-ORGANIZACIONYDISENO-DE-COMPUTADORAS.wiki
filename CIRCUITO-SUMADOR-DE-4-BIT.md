@@ -1,1 +1,0 @@
-# Tarea #990 Subir a su repositorio el circuito sumador de 4 bits, cableado en el simulador. Subir archivo t screenshot.para antes del miércoles 13/09/23
