@@ -1,4 +1,4 @@
 
-## Presentacion de la materia
-## Rubrica
-## Dinamica de clase
+## 1.-Presentacion de la materia
+## 2.-Rubrica
+## 3.-Dinamica de clase
