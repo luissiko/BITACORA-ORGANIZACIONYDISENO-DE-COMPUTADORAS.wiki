@@ -15,7 +15,7 @@ Access Google Drive with a Google account (for personal use) or Google Workspace
 ## Tarea #997 -  Compartir una noticia sobre tecnologia/redes/seguridad, (Compartir el link en el canal de ⁠noticias ) esta tarea es diaria
 Tarea #995 - En la wiki de su repositorio de github, llevar una bitacora que documente cada clase. Ya sea en formato de apuntes o a manera de resumen de lo que se vio en clase. La bitacora debe estar hecha con Markdown. 
 
-### ## Sesion 1:
+## Sesion 1:
 
 Presentacion de la materia
 Rubrica
