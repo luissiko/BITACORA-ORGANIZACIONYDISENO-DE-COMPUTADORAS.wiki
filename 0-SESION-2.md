@@ -13,10 +13,10 @@ Hardware:
 ![HADWARE](https://img.freepik.com/vector-premium/conjunto-iconos-dibujos-animados-computadora-hardware-computadora_158626-84.jpg)
 
 Software: El software se refiere a todos los programas, instrucciones y datos que una computadora utiliza para llevar a cabo diversas tareas. En otras palabras, el software es la parte lógica e intangible del sistema informático. Puede dividirse en dos categorías principales:
-![SOFTWARE](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhij-f9foNgjvE8vCxXHy77epa6Ov1i6kh9f2l0-yH-WxvhIcRK-IGE3I8j9BtUu7MSd_ErQ6n8zxEpUmOdVK3yZwoxTzrR1lmbjWEaneMlEBXxsg9Nhv1ktKJH9w0tPRdFwgLeSjzANdqYpMCYJCMjSNHQAXsdVr3rUSQyWzlhqaWN3ERUn8Sv0qYk/s16000/Desarrollo%20web%20AdobeStock_267524919.jpg)
+![SOFTWARE](https://concepto.de/wp-content/uploads/2015/03/software-1-e1550080097569.jpg)
 
 Software de sistema: Es el software que proporciona las funciones esenciales para operar la computadora, como el sistema operativo, controladores de dispositivo y utilidades del sistema. Software de aplicación: Son programas diseñados para realizar tareas específicas para los usuarios, como procesadores de texto, hojas de cálculo, navegadores web, videojuegos, entre otros.
-![SOFTWARE DEL SISTEMA](https://okhosting.com/wp-content/uploads/2016/05/Software-de-Sistema.png)
+![SOFTWARE DE SISTEMA](https://img.tecnomagazine.net/2019/05/software-de-sistema.jpg)
 
 ## 2.-Partes de una computadora (Enlistas las parte de una computadora, hardware, software, perifericos, entrada y salida, etc ...)
 Hardware:
