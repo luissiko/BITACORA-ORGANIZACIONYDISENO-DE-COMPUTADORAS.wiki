@@ -61,14 +61,20 @@ Lenguajes de programacion compilados e interpretados
 
 Entregar 01/09/2023
 
-## Tarea #992 Subir a su repositorio de tareas todos los ejercicios realizados en clase, y cableados usando el simulador de circuitos. <@&1140765298358751292>  para el 20/09/2023 a más tardar. Subir tabla de verdad, diagrama y circuito cableado en el simulador.
+## Tarea #992 
+Subir a su repositorio de tareas todos los ejercicios realizados en clase, y cableados usando el simulador de circuitos. 
+para el 20/09/2023 a más tardar.
+Subir tabla de verdad, diagrama y circuito cableado en el simulador.
 
-## Tarea #991 Subir a su repositorio el circuito comparador de 4 bits, cableado en el simulador. Subir archivo y screenshot.
- <@&1140765298358751292> para antes del miércoles 13/09/23
+## Tarea #991 
+Subir a su repositorio el circuito comparador de 4 bits, cableado en el simulador. Subir archivo y screenshot.
+para antes del miércoles 13/09/23
 
-## Tarea #990 Subir a su repositorio el circuito sumador de 4 bits, cableado en el simulador. Subir archivo t screenshot. 
-<@&1140765298358751292> para antes del miércoles 13/09/23
+## Tarea #990 
+Subir a su repositorio el circuito sumador de 4 bits, cableado en el simulador. Subir archivo t screenshot. 
+ para antes del miércoles 13/09/23
 
-## Tarea #989 Realizar el circuito de la ALU, en el simulador de circuitos. Subirlo a su repo, antes del 20/09/23. 
-<@&1140765298358751292>
+## Tarea #989
+ Realizar el circuito de la ALU, en el simulador de circuitos. Subirlo a su repo, antes del 20/09/23. 
+
 
