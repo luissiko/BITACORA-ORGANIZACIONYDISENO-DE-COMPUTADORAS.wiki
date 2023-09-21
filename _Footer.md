@@ -1,5 +1,5 @@
 # BITACORA DE DISEÑO DE DATOS ESTRUCTURADO:
-![](https://img.freepik.com/vector-premium/dibujos-animados-cara-feliz-emoji-diseno-simple-estilo-minimalista-ilustracion_529206-159.jpg)
+![](https://scontent.fmid4-1.fna.fbcdn.net/v/t39.30808-6/260112363_4565766270171961_9184574007455738927_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=1b51e3&_nc_ohc=vgJ7g83vJkkAX-EJ9T8&_nc_ht=scontent.fmid4-1.fna&oh=00_AfB3U8wqfLc6qvNsvVW8pJ9Z6wDXpW6-d4c0AM1pimLjfQ&oe=65111425)
 ## Tarea #999
 Crear cuenta de https://github.com/
 crear un repositorio para llevar un portafolio de tareas
