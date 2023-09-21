@@ -1,5 +1,5 @@
 # BITACORA DE DISEÑO DE DATOS ESTRUCTURADO:
-![](https://w0.peakpx.com/wallpaper/649/570/HD-wallpaper-binary-abstract-number-tech-technology.jpg)
+![](https://w0.peakpx.com/wallpaper/824/708/HD-wallpaper-numbers-binary-code-hand-technology.jpg)
 ## Tarea #999
 Crear cuenta de https://github.com/
 crear un repositorio para llevar un portafolio de tareas
