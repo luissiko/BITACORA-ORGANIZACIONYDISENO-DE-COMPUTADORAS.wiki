@@ -1,6 +1,8 @@
 # Realizar los 12 ejercicios del sitio http://box-256.com/,
 ##  subir codigo al repositorio y capturas de pantalla. Entregar Miercoles 25/10/2023
 
+### https://docs.google.com/document/d/1qpeBOqzzzOBNrtLQ_zRA7q04KMepIzmRHSyzIT3ILBo/edit?usp=sharing
+
 ## EJERCICIO #1
 PIX @9C 002 000
 ADD *88 @9C @9C
