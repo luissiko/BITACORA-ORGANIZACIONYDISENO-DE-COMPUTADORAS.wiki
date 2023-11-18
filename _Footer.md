@@ -1,4 +1,4 @@
-# BITACORA DE DISEÑO DE DATOS ESTRUCTURADO:
+# BITACORA DE DISEÑO DE PATRONES DE DATOS ESTRUCTURADO:
 ![](https://w0.peakpx.com/wallpaper/824/708/HD-wallpaper-numbers-binary-code-hand-technology.jpg)
 ## Tarea #999
 Crear cuenta de https://github.com/
