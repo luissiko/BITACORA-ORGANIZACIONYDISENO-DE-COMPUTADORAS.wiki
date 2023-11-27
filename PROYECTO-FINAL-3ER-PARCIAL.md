@@ -13,7 +13,11 @@ https://drive.google.com/file/d/1R2aYrwujKOU_EVvIXVdxBPYTzSaB7DBp/view?usp=drive
 Codigos de los componente y de la arjeta arduino R3:
 
 https://www.onlinegdb.com/ujp3OK5Zj
+
 https://www.onlinegdb.com/xLY9rd0O5
+
 https://www.onlinegdb.com/h9vcCc6VtT
+
 https://www.onlinegdb.com/KS4yP3fEv
+
 https://www.onlinegdb.com/AAa54bpwf
