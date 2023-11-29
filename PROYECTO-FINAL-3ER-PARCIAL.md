@@ -6,9 +6,12 @@
 
 
 # COSTOS APROX:
-## Robot kit arduino con componentes Arduino,modulo tracking line, modulo Bluetooh,Modulo infrarojo,servomotors de las llantas,sensor ultrasonico, (4) ,cables, conectores$ 3,999.
+## Robot kit arduino con componentes Arduino,modulo tracking line, modulo Bluetooh,Modulo 
+infrarojo,servomotors de las llantas,sensor ultrasonico, (4) ,cables, conectores                $3,999.
 ## Bateria recargable de 3.7 volt  $100 C/U
-## Cargador de baterias  $100.
+## Cargador de baterias            $100.
+
+# DOCUMENTACION Y LO APRENDIDO DURANTE EL SEMESTRE.
 
 https://drive.google.com/file/d/181xm2FZedTIqKs9qg_ubsdidEJHDlYcU/view?usp=drive_link
 
