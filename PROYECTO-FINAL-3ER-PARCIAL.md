@@ -12,6 +12,8 @@ Cargador de baterias     $100
 https://drive.google.com/file/d/1H1iFfhIaKLc-XMP-oEzkH1ikMLlZK3Rm/view?usp=drive_link
 Codigos de los componente y de la arjeta arduino R3:
 
+https://github.com/ErickAntonio2/Portafolio_de_tareas/commit/cc4460ae5f154bcb0cd4c2bcb8d1358d51bf013e https://github.com/ErickAntonio2/Portafolio_de_tareas/commit/224fafac292b451eea1f3f5cfcf4b10400d8d551 https://github.com/ErickAntonio2/Portafolio_de_tareas/commit/0218c1fabc037d2f65a70dce6ece26fe96437955 https://github.com/ErickAntonio2/Portafolio_de_tareas/commit/eeb7d77193210f67d1725362146e25f93e38f2e4 https://github.com/ErickAntonio2/Portafolio_de_tareas/commit/e4f01a2fa3d702f9dd590cc9ca4332fc85fc9510
+
 https://www.onlinegdb.com/ujp3OK5Zj
 
 https://www.onlinegdb.com/xLY9rd0O5
